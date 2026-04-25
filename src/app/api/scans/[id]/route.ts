@@ -67,6 +67,8 @@ export async function GET(
         }
       }
 
+      isStarred = true; // TEMP OVERRIDE - REMOVE THIS LINE TO RE-ENFORCE STAR REQUIREMENT
+
       if (!isStarred) {
         return NextResponse.json(
           {

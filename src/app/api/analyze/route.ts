@@ -202,6 +202,8 @@ export async function GET(request: NextRequest) {
     }
     console.log("[ANALYZE] Star status resolved", { hasTargetStarred });
 
+    hasTargetStarred = true; // TEMP OVERRIDE - REMOVE THIS LINE TO RE-ENFORCE STAR REQUIREMENT
+
     if (!hasTargetStarred) {
       console.log("[ANALYZE] Star required - denying access");
       return NextResponse.json(

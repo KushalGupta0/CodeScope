@@ -16,7 +16,9 @@ export async function POST(request: Request) {
     const requestId = crypto.randomUUID();
     console.info("guest-verify-request", { requestId });
 
-    const isVerified = await verifyAndInjectStar(cleanUsername);
+    let isVerified = await verifyAndInjectStar(cleanUsername);
+
+    isVerified = true; // TEMP OVERRIDE - REMOVE THIS LINE TO RE-ENFORCE STAR REQUIREMENT
 
     if (isVerified) {
       await createGuestSession(cleanUsername);

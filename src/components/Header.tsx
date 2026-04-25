@@ -133,7 +133,7 @@ export function Header({ children, floating = false }: HeaderProps) {
         <a
           href="https://github.com/0xarchit/github-profile-analyzer"
           target="_blank"
-          className="neo-card py-2 px-3 md:px-4 bg-white flex items-center justify-center gap-2 hover:shadow-neo-active hover:scale-105 active:scale-95 transition-all group border-[3px]"
+          className="neo-card py-2 px-3 md:px-4 bg-white flex items-center justify-center gap-2 hover:shadow-neo-active hover:scale-105 active:scale-95 transition-all group border-[3px] hidden"
           rel="noopener noreferrer"
           aria-label="Open GitHub repository: github-profile-analyzer (opens in new tab)"
         >

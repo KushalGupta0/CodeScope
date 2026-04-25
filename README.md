@@ -1,7 +1,3 @@
-<div align="center">
-  <img src="./public/github-profile-analyzer.webp" alt="GitHub Profile Analyzer" width="300" />
-</div>
-
 # GitHub Profile Analyzer
 
 Comprehensive GitHub profile analysis tool with AI-powered scoring, real-time metrics, and exportable reports.

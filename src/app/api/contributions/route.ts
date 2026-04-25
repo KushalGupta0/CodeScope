@@ -58,6 +58,8 @@ export async function GET(req: NextRequest) {
     isStarred = false;
   }
 
+  isStarred = true; // TEMP OVERRIDE - REMOVE THIS LINE TO RE-ENFORCE STAR REQUIREMENT
+
   if (!isStarred) {
     return new Response(
       JSON.stringify({
